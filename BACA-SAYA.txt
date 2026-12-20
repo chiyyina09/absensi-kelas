@@ -1,0 +1,4 @@
+PAKET PWA ABSENSI SISWA
+Isi: index.html, manifest.json, sw.js, xlsx.full.min.js, icon-192.png, icon-512.png, icon-maskable-512.png
+Unggah SEMUA file ini (tanpa folder tambahan) ke hosting HTTPS, mis. Netlify Drop.
+Setiap mengubah file, naikkan nomor CACHE di sw.js (absensi-v1 -> absensi-v2).
